@@ -1,0 +1,39 @@
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: BTC price exceeded 1000 → 5000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: BTC price exceeded 1000 → 5000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: BTC price exceeded 1000 → 5000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: BTC price exceeded 1000 → 5000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+Alert: BTC price exceeded 1000 → 5000.0
+Alert: RBC price exceeded 1000 → 4000.0
+Alert: TRC price exceeded 1000 → 8000.0
+ALERT [Tue Dec 16 14:28:35 IST 2025]: BTC exceeded $1000 → $5000.00
+ALERT [Tue Dec 16 14:28:35 IST 2025]: RBC exceeded $1000 → $4000.00
+ALERT [Tue Dec 16 14:28:35 IST 2025]: TRC exceeded $1000 → $8000.00
+ALERT [Tue Dec 16 14:28:35 IST 2025]: BTC exceeded $1000 → $5000.00
+ALERT [Tue Dec 16 14:28:35 IST 2025]: RBC exceeded $1000 → $4000.00
+ALERT [Tue Dec 16 14:28:35 IST 2025]: TRC exceeded $1000 → $8000.00
